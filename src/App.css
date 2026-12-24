@@ -1,0 +1,116 @@
+:root {
+  --bg-main: #121018;
+  --bg-surface: #1e1b2e;
+  --bg-surface-hover: #26223a;
+  --border-subtle: #2e2947;
+  --accent: #9d5cff;
+  --accent-soft: rgba(157, 92, 255, 0.16);
+  --text-main: #f5f2ff;
+  --text-muted: #b9b2d1;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+}
+
+.custom-navbar {
+  background-color: var(--bg-surface) !important;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.custom-navbar .nav-link {
+  color: var(--text-muted);
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+  color: var(--accent);
+}
+
+.hero-section {
+  background: radial-gradient(
+    circle at top,
+    rgba(157, 92, 255, 0.22),
+    transparent 65%
+  );
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.hero-title {
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.hero-subtitle {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+
+.section-title {
+  font-weight: 700;
+  color: var(--text-main);
+  border-left: 4px solid var(--accent);
+  padding-left: 0.75rem;
+}
+
+.team-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  overflow: hidden;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+}
+
+.team-avatar {
+  height: 240px;
+  object-fit: cover;
+  background: linear-gradient(135deg, #2a2144, var(--accent-soft));
+}
+
+.team-name {
+  color: var(--text-main);
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.team-role {
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.team-bio {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.team-link {
+  background-color: var(--accent-soft);
+  color: var(--text-main);
+  border: 1px solid rgba(157, 92, 255, 0.45);
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.team-link:hover {
+  background-color: var(--accent);
+  color: #ffffff;
+}
+
+.site-footer {
+  background-color: var(--bg-surface);
+  border-top: 1px solid var(--border-subtle);
+  color: var(--text-main);
+}
+
+.text-secondary-custom {
+  color: var(--text-muted);
+}
